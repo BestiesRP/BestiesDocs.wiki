@@ -6,11 +6,11 @@ If someone opens a ticket saying **"my Tebex code is invalid"**, there are **two
    Unfortunately, about **80% of these tickets are just people using the wrong command**.  
    - If they purchased a **Starter Pack**, they need to use:  
      ```
-     /redeem
+     /redeem [tebex-id]
      ```
    - If they purchased **BestiesBucks or VIP**, they need to use:  
      ```
-     /redeem_tokens
+     /redeem_tokens [tebex-id]
      ```
    > _(Yes, this is explained on Tebex, but people almost never read it.)_
 
