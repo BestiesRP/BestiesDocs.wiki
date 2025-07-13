@@ -1,5 +1,3 @@
-# Welcome to the Besties Roleplay Wiki
-
 Hey! Welcome to the **Besties RP Wiki**—your one-stop spot for everything you need to know about the city.
 
 Here you’ll find:
