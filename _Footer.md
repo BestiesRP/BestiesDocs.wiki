@@ -1,0 +1,1 @@
+[Moderator Guide](https://github.com/BestiesRP/BestiesDocs/wiki/Section-1:-Moderator-Guide)
