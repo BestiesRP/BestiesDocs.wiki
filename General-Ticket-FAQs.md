@@ -8,7 +8,61 @@ If someone opens a ticket asking **"Can I open a business?"**, here’s the resp
 ---
 
 No need to escalate these tickets—just close them after asking them if there's anything else they need.
+## VIP Purchase Tickets
 
+When someone opens a ticket saying they purchased **VIP**, here’s what to do:
+
+---
+
+### Step 1: Thank them!
+
+> “Omg yayyy! Thanks for supporting Besties! 🤍”
+
+---
+
+### Step 2: Give them the redemption instructions
+
+Let them know they need to run this command **in city**:
+```
+/redeem_tokens <their tebex code>
+```
+
+Example:
+```
+/redeem_tokens tbx-32519225a15038-df158e
+```
+
+---
+
+### Step 3: Tell them about VIP perks
+
+- The **VIP Shop** is located **past the airport**  
+- VIP cars **switch out every 3rd Wednesday of the month**  
+- The **VIP Auction** happens on the **first Saturday of each month**
+
+---
+
+### Step 4: Get their social media accounts
+
+> “Could you send over your social media accounts so we can get those verified? :)”
+
+---
+### Step 5: Verify their social media in city
+
+Once they send their social accounts, a **City Admin+** needs to run:
+```
+/verifyuser [service] [username]
+```
+Example:
+```
+/verifyuser birdy allie
+```
+
+Repeat for each account they provide.
+
+---
+
+Once this is done, you can close the ticket!
 
 ## Handling Tebex Redemption Issues
 
