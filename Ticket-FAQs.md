@@ -27,3 +27,25 @@ If you're handling the ticket, please **confirm BOTH of these things first**:
 - Are they using the **correct command** based on what they bought?
 
 If both are true and it’s still not working, that’s when it might be a **database issue Jenn needs to fix**.
+
+## Drag RP Requests
+
+If someone requests to do **Drag RP**, please send them these guidelines and **make sure they agree to all of them**:
+
+### Drag RP Rules:
+
+- You are not allowed to do any crime/criminal activities or intentional PVP conflict RP while in drag.
+  
+- You must always identify yourself as your character when speaking to law enforcement or staff, you cannot use drag as a means to hide your character's identity or pretend to be a different soul.
+  
+- Drag forms are intended for creative expression, roleplay and fun so it must never be used to offend, discriminate against, or disrespect members of any community.
+
+---
+
+### After they agree:
+
+- **A City Admin will need to give them access to the clothing menu.** Ask them to **ping you when they are in city and in a location where they can safely customize their character.**
+
+- Let them know: **They will need to save their drag outfit in the clothing store to be able to swap back and forth.**
+
+---
