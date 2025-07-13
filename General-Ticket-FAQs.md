@@ -26,7 +26,7 @@ If you're handling the ticket, please **confirm BOTH of these things first**:
 - Have they **waited at least 10–15 minutes** since purchasing?  
 - Are they using the **correct command** based on what they bought?
 
-If both are true and it’s still not working, that’s when it might be a **database issue Jenn needs to fix**.
+If both are true and it’s still not working, that’s when it would require intervention. Ask for their Tebex purchase ID so someone with database access can check to see if it exists in the `cd_vipshop` table. If it doesn't exist, we can send them the tokens in city with `/viptokens_add` or the Tebex ID can be inserted into the `cd_vipshop` table for them to redeem on their own time.
 
 ## Drag RP Requests
 
