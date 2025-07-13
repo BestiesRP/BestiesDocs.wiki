@@ -19,7 +19,7 @@ If someone opens a ticket saying **"my Tebex code is invalid"**, there are **two
 
 ---
 
-### What to do before escalating:
+### Escalating
 
 If you're handling the ticket, please **confirm BOTH of these things first**:
 
@@ -32,7 +32,7 @@ If both are true and it’s still not working, that’s when it might be a **dat
 
 If someone requests to do **Drag RP**, please send them these guidelines and **make sure they agree to all of them**:
 
-### Drag RP Rules:
+### Drag RP Rules
 
 - You are not allowed to do any crime/criminal activities or intentional PVP conflict RP while in drag.
   
@@ -42,7 +42,7 @@ If someone requests to do **Drag RP**, please send them these guidelines and **m
 
 ---
 
-### After they agree:
+### Next Steps
 
 - **A City Admin will need to give them access to the clothing menu.** Ask them to **ping you when they are in city and in a location where they can safely customize their character.**
 
