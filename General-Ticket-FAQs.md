@@ -14,13 +14,13 @@ When someone opens a ticket saying they purchased **VIP**, here’s what to do:
 
 ---
 
-### Step 1: Thank them!
+#### Step 1: Thank them!
 
 > “Omg yayyy! Thanks for supporting Besties! 🤍”
 
 ---
 
-### Step 2: Give them the redemption instructions
+#### Step 2: Give them the redemption instructions
 
 Let them know they need to run this command **in city**:
 ```
@@ -34,7 +34,7 @@ Example:
 
 ---
 
-### Step 3: Tell them about VIP perks
+#### Step 3: Tell them about VIP perks
 
 - The **VIP Shop** is located **past the airport**  
 - VIP cars **switch out every 3rd Wednesday of the month**  
@@ -42,12 +42,12 @@ Example:
 
 ---
 
-### Step 4: Get their social media accounts
+#### Step 4: Get their social media accounts
 
 > “Could you send over your social media accounts so we can get those verified? :)”
 
 ---
-### Step 5: Verify their social media in city
+#### Step 5: Verify their social media in city
 
 Once they send their social accounts, a **City Admin+** needs to run:
 ```
