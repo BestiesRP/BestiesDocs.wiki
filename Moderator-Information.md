@@ -14,23 +14,21 @@ Follow these outlined steps to properly manage and assist with the whitelist pro
 Learn how communication flows within the team and who to contact in various situations.
 
 
-> *Here, you will find everything you need to make your life easier as a moderator and help things run smoothly here at Besties!*
-
-> 💖 *Welcome aboard to the team! We are so happy you’ve joined our wonderful Besties Family!*
+>`Here, you will find everything you need to make your life easier as a moderator and help things run smoothly here at Besties!💖 Welcome aboard to the team! We are so happy you’ve joined our wonderful Besties Family`
 
 ---
 
 ## 📋 Your Roles  
 Understand your responsibilities and expectations as a Besties Moderator.
 
-### 📌 YOUR PRIMARY RESPONSIBILITY   
+### 📌 **Your Primary Responsibility**   
 **Oversee the Whitelist Process**
 
 As a moderator, your **primary responsibility** is overseeing the whitelist process, which constitutes the majority of your role. You serve as the **gatekeepers of Besties**, and it is essential that you screen each individual with **care, professionalism, and discretion**.
 
 Should any issues arise during the process, please do not hesitate to seek assistance. We have **several tiers of staff** available to support you at all times. You are encouraged to **ask questions** or **escalate a whitelist** to a higher-level staff member whenever necessary.
 
-### 📌 **YOUR SECONDARY RESPONSIBILITY**  
+### 📌 **Your Secondary Responsibility**  
 **Facilitate Communication and Information Flow**
 
 Your **secondary responsibility** as a moderator is facilitating the proper flow of information to the appropriate staff teams. With a high volume of tickets submitted daily, accurately directing each inquiry is essential to maintaining an efficient workflow across departments.
