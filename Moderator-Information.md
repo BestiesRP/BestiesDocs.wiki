@@ -34,3 +34,26 @@ Should any issues arise during the process, please do not hesitate to seek assis
 Your **secondary responsibility** as a moderator is facilitating the proper flow of information to the appropriate staff teams. With a high volume of tickets submitted daily, accurately directing each inquiry is essential to maintaining an efficient workflow across departments.
 
 It is important that you **gather all necessary details** before passing a ticket along to ensure clarity and avoid miscommunication. When discussing specific tickets, please utilize the **staff chat** to maintain organization and prevent confusion within the team.
+
+---
+
+## ✅ Whitelist Steps 
+
+### 📌 **Step 1: Verify Discord Account Age**  
+Check the user's Discord account join date. If the account is less than 6 months old, politely decline their whitelist request.
+- If any issues arise during this step, escalate the matter to a higher-level staff member for further review.
+
+### 📌 **Step 2: Check VVarden Status**  
+Use the following command to verify the user's status with VVarden Bot:
+>Note: there will be other bots as a selection **only use the VVarden Bot**
+
+```plaintext
+/checkuser
+```
+
+
+---
+
+## 🪖 Chain of Command & Information Passing
+
+### 📌 **Your Primary Responsibility**  
