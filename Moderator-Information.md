@@ -33,8 +33,8 @@ Should any issues arise during the process, please do not hesitate to seek assis
 
 If a user is causing disruption in any Discord channel, please follow the outlined procedures to ensure that order and peace are maintained.
 1. Open Mod View on discord or right click the user's name to access the option for the next step.
-2. If the issue is not as severe simply timeout the user. If needed delete their messages.
-3. If the situation is severe ban the user. If someone is banned you will be given the option to delete their messages, **MAKE SURE TO DO THIS**. 
+2. If the issue is not as severe simply **timeout** the user. If needed delete their messages.
+3. If the situation is severe **ban** the user. If someone is banned you will be given the option to delete their messages, **MAKE SURE TO DO THIS**. 
 
 <img width="173" height="147" alt="image" src="https://github.com/user-attachments/assets/0cc4135c-4f28-4c30-968a-80a041a1c97a" />
 <img width="451" height="320" alt="image" src="https://github.com/user-attachments/assets/77a37b56-a432-4d41-a352-d9ae42410d61" />
