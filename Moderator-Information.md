@@ -51,19 +51,24 @@ Use the following command to verify the user's status with VVarden Bot:
 /checkuser
 ```
 
-
 If the user has a **cheater tag with 3 blacklisted discords**, their account must be banned immediately. State this before closing the ticket and banning:
 > Hi, unfortunately you have been found to be in 3 or more blacklisted discords which leads to an association to a Cheater flag placed on your account. Due to this fact and our policy regarding the matter we will not be accepting your application into our community. We wish you luck on future servers. 
 
 *Please Note: This measure prevents the user from circumventing the process by appealing through VVarden and attempting to open another whitelist request shortly thereafter.*
 
-If the user has flagged **cheater tag with 2 or less blacklisted discords**, they must submit an appeal through VVarden.
+If the user has flagged **leaker tag or cheater tag with 2 or less blacklisted discords**, they must submit an appeal through VVarden.
 In the ticket, type this command to provide information regarding the bot and the link to the Warden Discord. 
 ```plaintext
 /about
 ```
 After that, include the following message to the user:
 > Hey there! It looks like your account was flagged in ___ blacklisted servers. We need this removed, and you can do so by submitting an appeal to the Warden Discord. If they remove the flag, we can proceed with your application. You can use the command /checkself to see which servers have flagged your account. You will need to leave those servers and then submit an appeal in the Warden Discord (linked above) to have the flag removed. Please let us know when you’ve completed this, and we can move forward with your application.
+
+If the user has a **supporter tag**, their account must be banned immediately. State this before closing the ticket and banning:
+> Hi, unfortunately you have been found to have a supporter tag on your account. Due to this fact and our policy regarding the matter we will not be accepting your application into our community. We wish you luck on future servers. 
+
+*Please Note: This measure prevents the user from circumventing the process by appealing through VVarden and attempting to open another whitelist request shortly thereafter.*
+
 ---
 
 ## 🪖 Chain of Command & Information Passing
