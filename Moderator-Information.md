@@ -2,13 +2,13 @@
 
 Welcome to your **Moderator Guide** – your go-to resource for everything you need to know regarding:
 
-## 📋 Your Roles  
+📋 Your Roles  
 Understand your responsibilities and expectations as a Besties Moderator.
 
-## ✅ Whitelist Steps  
+✅ Whitelist Steps  
 Follow these outlined steps to properly manage and assist with the whitelist process.
 
-## 🪖 Chain of Command & Information Passing  
+🪖 Chain of Command & Information Passing  
 Learn how communication flows within the team and who to contact in various situations.
 
 ---
