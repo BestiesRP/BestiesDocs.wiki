@@ -6,14 +6,14 @@ This causes a **storage access issue** that needs to be manually fixed.
 
 ---
 
-### What we need from the ticket:
+### Relevant Information
 
 - **New owner’s name** (CitizenID will have to be retrieved from the database)  
 - **House ID** from `/managehomes`
 
 ---
 
-### How it’s fixed:
+### Solution
 
 Jenn (or someone with DB access) will:
 
