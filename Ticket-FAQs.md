@@ -32,7 +32,7 @@ If both are true and it’s still not working, that’s when it might be a **dat
 
 If someone requests to do **Drag RP**, please send them these guidelines and **make sure they agree to all of them**:
 
-### Drag RP Rules
+### Rules
 
 - You are not allowed to do any crime/criminal activities or intentional PVP conflict RP while in drag.
   
