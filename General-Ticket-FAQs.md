@@ -1,3 +1,15 @@
+## Business Applications
+
+If someone opens a ticket asking **"Can I open a business?"**, here’s the response:
+
+- **Business applications are currently closed.**  
+- We’ll make an **announcement when applications reopen**—there’s no set timeline right now.
+
+---
+
+No need to escalate these tickets—just close them after asking them if there's anything else they need.
+
+
 ## Handling Tebex Redemption Issues
 
 If someone opens a ticket saying **"my Tebex code is invalid"**, there are **two common reasons** this happens:
