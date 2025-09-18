@@ -11,4 +11,4 @@ JOIN bestiesrp.phone_phones p
     ON a.phone_number = p.phone_number
 JOIN bestiesrp.players pl
     ON p.owner_id = pl.citizenid
-WHERE a.username = 'USERNAME';```
+WHERE a.username = 'USERNAME';
