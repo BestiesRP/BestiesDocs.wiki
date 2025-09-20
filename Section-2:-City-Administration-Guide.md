@@ -18,6 +18,7 @@
 | 💵 **Give Money** | `/givemoney ID CASH AMOUNT` | Replace `ID` with player’s ID, `CASH` with type, `AMOUNT` with value |
 | 🎁 **Give Item** | `/giveitem ID ITEMNAME AMOUNT` | Ask staff for correct spawn name if unknown |
 | 💳 **Add Bestie Bucks** | `/viptokens_add ID AMOUNT` | Usually `10` — use only if code is correct and still failing |
+| 🧭 **Reset Player Position** | `/resetpos CITIZENID` | Use when a player is stuck on the Besties logo (get citizenid via `/characterinfo` in Discord) |
 
 > 📌 **Tip:** Keep these tables pinned or bookmarked — they save you time and avoid mistakes.
 
@@ -103,6 +104,28 @@ When someone reports an issue with **Bestie Bucks / VIP**:
 *(Usually this amount is `10`)*  
 
 ---
+
+
+---
+
+## 🧭 Fixing Stuck Players (Besties Logo Bug)
+
+If someone says they are **stuck on the Besties logo**, you can now reset their position in-city.  
+
+1. **Get Their CitizenID**  
+   - Use the Discord command:  
+   ```plaintext
+   /characterinfo
+   ```
+
+2. **Reset Their Position**  
+   - Once you have their citizenid, use the following in-city command:  
+   ```plaintext
+   /resetpos [citizenid]
+   ```
+
+> 📌 **Tip:** This is the fastest way to help players who can't load into the city properly.
+
 
 ## 💬 Engaging in Tickets  
 
