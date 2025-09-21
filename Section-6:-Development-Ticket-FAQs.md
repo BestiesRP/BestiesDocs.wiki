@@ -38,6 +38,6 @@ Execute the following SQL query:
 FROM players
 WHERE JSON_UNQUOTE(JSON_EXTRACT(charinfo, '$.firstname')) = 'JOHN' AND JSON_UNQUOTE(JSON_EXTRACT(charinfo, '$.lastname')) = 'DOE';`
 
-KEEP IN MIND `players` IS THE TABLE NAME, `charinfo` is the field name within the `players` table, and `$.firstname` and `$.lastname' are referring to the firstname and lastname json fields within the charinfo field. All of these are changeable if you understand what you are doing and what you are looking for. 
+KEEP IN MIND `players` IS THE TABLE NAME, `charinfo` is the field name within the `players` table, and `$.firstname` and `$.lastname` are referring to the firstname and lastname json fields within the charinfo field. All of these are changeable if you understand what you are doing and what you are looking for. 
 
 
