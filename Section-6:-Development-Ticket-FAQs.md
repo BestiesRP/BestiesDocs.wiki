@@ -47,7 +47,11 @@ A. If the citizenid is found having a skin in the playerskins table, check the l
 
 B. If the player is not found by citizenid in this table, for some reason their skin was deleted. At this point, you require an old backup to restore their values. Contact Jenn or Ryan who one or the other will hopefully have a recent backup. 
 
-1. THEN, with the values from either Jenn or Ryan, execute the following SQL statement AND REMEMBER DO NOT FORGET THE LAST COLUMN 'ACTIVE' THIS MUST BE SET TO 1, IF IT IS SET TO 0 IT WILL STILL NOT LOAD!!!!!:
+1. With the player offline: 
+
+2. THEN, with the values from either Jenn or Ryan, execute the following SQL statement AND REMEMBER DO NOT FORGET THE LAST COLUMN 'ACTIVE' THIS MUST BE SET TO 1, IF IT IS SET TO 0 IT WILL STILL NOT LOAD!!!!!:
+
+3. After inserting the SQL statement, you can instruct the player to fly in and test. 
 
 `INSERT INTO playerskins (id, citizenid, model, skin, active) 
 VALUES (); ` 
