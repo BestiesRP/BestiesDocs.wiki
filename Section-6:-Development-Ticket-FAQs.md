@@ -54,7 +54,7 @@ B. If the player is not found by citizenid in this table, for some reason their 
 `INSERT INTO playerskins (id, citizenid, model, skin, active) 
 VALUES (); ` 
 
-3. After inserting the SQL statement, you can instruct the player to fly in and test. 
+3. After executing the SQL statement, you can instruct the player to fly in and test. 
 
 WHERE VALUES IS THE VALUES RETRIEVED FROM JENN, AN EXAMPLE BEING: 
 
