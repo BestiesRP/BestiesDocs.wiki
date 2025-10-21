@@ -19,7 +19,7 @@
 | 🎁 **Give Item** | `/giveitem ID ITEMNAME AMOUNT` | Ask staff for correct spawn name if unknown |
 | 💳 **Add Bestie Bucks** | `/viptokens_add ID AMOUNT` | Usually `10` — use only if code is correct and still failing |
 | 🧭 **Reset Player Position** | `/resetpos CITIZENID` | Use when a player is stuck on the Besties logo (get citizenid via `/characterinfo` in Discord) |
-| 🔊 **Broadcast sound to all clients** | `/adminplaysoundtoallclients <NAME (ex "purge")> <YOUTUBE URL> <VOLUME (0-100)> <loop (true/false)>  ` | Used when an Admin wants to play a sound to every client in the server, such as in a Purge event. **SHOULD ALMOST NEVER BE USED**|
+| 🔊 **Broadcast sound to all clients** | `/adminplaysoundtoallclients <NAME (ex "purge")> <YOUTUBE URL> <VOLUME (0-1.0)> <loop (true/false)>  ` | Used when an Admin wants to play a sound to every client in the server, such as in a Purge event. **SHOULD ALMOST NEVER BE USED**|
 
 
 > 📌 **Tip:** Keep these tables pinned or bookmarked — they save you time and avoid mistakes.
