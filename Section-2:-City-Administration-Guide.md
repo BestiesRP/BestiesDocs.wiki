@@ -18,6 +18,7 @@
 | 💵 **Give Money** | `/givemoney ID CASH AMOUNT` | Replace `ID` with player’s ID, `CASH` with type, `AMOUNT` with value |
 | 🎁 **Give Item** | `/giveitem ID ITEMNAME AMOUNT` | Ask staff for correct spawn name if unknown |
 | 💳 **Add Bestie Bucks** | `/viptokens_add ID AMOUNT` | Usually `10` — use only if code is correct and still failing |
+| 🧍 **Find Player's Citizen ID** | `/findplayer firstname lastname` | — Find a player's citizen id by using their first and last name, usually to then reset that player's location. |
 | 🧭 **Reset Player Position** | `/resetpos CITIZENID` | Use when a player is stuck on the Besties logo (get citizenid via `/characterinfo` in Discord) |
 | 🔊 **Broadcast sound to all clients** | `/adminplaysoundtoallclients <NAME (ex "purge")> <YOUTUBE URL> <VOLUME (0-1.0)> <loop (true/false)>  ` | Used when an Admin wants to play a sound to every client in the server, such as in a Purge event. **SHOULD ALMOST NEVER BE USED**|
 
