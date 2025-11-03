@@ -1,1 +1,13 @@
-Type here
+New Business Guide
+- Add job with grades/ranks in qbx_core.shared.jobs
+- Add job into billing script at randol_billing.config
+- [OPTIONAL] Add new lua file for business into Renewed-Businesses.businesses folder and set up points
+- Add job, zones, stats to multijob script at sd-multijob.config
+- [OPTIONAL] If adding stats, integrate them into the other scripts
+- Add business to reviews on sd-reviews.config
+- Add bank account to banking script in city via banking admin panel
+- Add any additional needed scripts and configure them
+- Set up zoned property of business for purchase (maybe?)
+- Set up door locks with /doorlock in city with job
+- [OPTIONAL] If additional ingredients are needed, add them to shops and Renewed-Businesses
+- Add to services app on lb-phone
