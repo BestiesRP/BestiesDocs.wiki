@@ -171,7 +171,7 @@ For the following, explain its meaning, why it’s important, and give three exa
 POWERGAMING
 Powergaming means forcing actions on others without giving them a fair chance to respond. It’s important because RP requires consent, realism, and equal opportunity for interaction. Powergaming ruins scenes by removing player agency. Examples include: forcing someone into a car with no RP, surviving impossible injuries, or using mechanics in ways that ignore realism.
 NLR — New Life Rule
-NLR means that after you fully die and respawn, you forget the events leading to your death. It’s important because it prevents revenge, metagaming, and unrealistic looping storylines. Without NLR, conflicts would never end. Examples include: not returning to the scene of death, not hunting your killer, and not using previous-life information.
+NLR means that after you fully die and respawn, you forget the events leading to your death. It’s important because it prevents revenge, metagaming, and unrealistic looping storylines. Without NLR, conflicts would never end. Examples include: returning to the scene of death, not hunting your killer, and not using previous-life information.
 FAIL RP
 Fail RP is any action that breaks immersion or ignores realistic behavior. It’s important because the server depends on quality storytelling. Fail RP disrupts scenes and reduces enjoyment for others. Examples: running from four guns aimed at you, joking during a life-threatening situation, or refusing to value fear.
 RDM — Random Deathmatch
@@ -181,7 +181,7 @@ VDM means using a vehicle as a weapon without RP justification. It’s important
 NVL — No Value of Life
 NVL means not acting as if your character values their survival. It’s important because RP should reflect realistic fear and consequences. Ignoring danger ruins immersion. Examples: fighting while surrounded by guns, refusing to comply when outnumbered, or charging a vehicle head-on.
 
-If you’re in Gang A and at war with Gang B, can you kill a Gang B member on sight just because you see them?
+If you and three gang members stop someone to rob them and they refuse to comply, what should you do next?
 No, you cannot kill on sight. Gang beef still requires valid RP, escalation, and interaction. Simply seeing a rival isn’t enough reason to shoot. Proper initiation and storyline development are required.
 
 If you and three gang members stop someone to rob them and they mouth off or refuse to comply, what should you do next?
@@ -197,16 +197,16 @@ SITUATIONAL QUESTIONS
 If you’re planning a bank robbery with two friends and the getaway driver wants to use a two‑seater car, how would your character handle it?
 My character would remind the team that a two-seater makes escape impossible for everyone. They would calmly insist on switching to a proper vehicle rather than risking the entire plan. They would offer solutions, such as stealing a larger car or delaying the robbery. Their goal is to keep things realistic and successful.
 
-If three armed individuals jump out, point guns at you, and demand you get in the car, what would your character do next?
+If three armed individuals point guns at you and demand you get in the car, what would your character do next?
 My character would comply because their life is in danger. They would avoid escalating and follow commands realistically. Survival comes first in any kidnapping scenario. They would only act once safe or when an opportunity arises.
 
-If a gunfight breaks out outside the Wildflower Cafe while you’re working, how does your character respond?
+If a gunfight breaks out outside the Wildflower Cafe while you’re working, how would your character respond?
 My character would prioritize safety by hiding, locking doors, and protecting customers. They would not run outside or get involved. After the situation stabilizes, they would call authorities. Their actions stay grounded and non-heroic.
 
-If a friend messages you on a platform like Discord saying they’ve been kidnapped and asking for help, what should you do?
+If a friend messages you on a Discord saying they’ve been kidnapped and asking for help, what should you do?
 Out-of-city communication is considered metagaming. I cannot act on Discord messages. My character can only respond to information learned in-city. You tell the friend to use in-city communication.
 
-If RP causes tension and you get frustrated with another player, how would your character and you handle future interactions?
+If RP causes tension and you get frustrated with another player, how would your character react?
 My character stays professional and avoids escalating conflict. I would separate OOC feelings from IC actions. If needed, I’d step away to cool down. I’d also report issues to staff rather than reacting emotionally.
 
 If you see a rule violation happening in real time, like RDM, Fail RP, or powergaming, what would you do?
