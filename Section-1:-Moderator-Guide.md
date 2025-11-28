@@ -145,20 +145,29 @@ https://undetectable.ai/
 **EXAMPLE OF ANSWERS FOR APPLICATION**
 
 BASIC INFORMATION
-How old are you?
+How old are you? If found to be underage you will be banned.
  I am 22 years old, fully meeting the age requirement for Besties RP. I understand that being underage results in a ban. I am comfortable following all community rules and maintaining maturity.
+
 Why do you want to join Besties RP?
  I want to join Besties RP because the server emphasizes story-driven interactions, strong community standards, and quality roleplay. I’m looking for a server where my character can grow, meet new people, and participate in long-term narratives. I enjoy serious RP settings with active staff and structured rules. Besties RP provides all of that.
-Do you have experience with roleplaying?
+
+Do you have any experience with roleplaying in FiveM or any other games?
  Yes, I have experience roleplaying in FiveM, along with story-based RP in games like GTA Online, Red Dead RP, ARK, and Rust. Over time, I’ve learned how to build characters, follow rules, and contribute to ongoing RP. I’m familiar with crime RP, civilian RP, and emergency services RP.
 
-Character Backstory (300 words)
+Please provide your character’s backstory (personality, background, goals, and future plans) (300 words)
 Character Name: Your Choice — I can generate one if you want
 My character grew up in a low-income neighborhood where survival meant learning how to adapt quickly, observe people carefully, and rely on resourcefulness more than luck. From a young age, they developed a strong sense of independence after dealing with an unstable home life, forcing them to work multiple small jobs just to keep things afloat. These difficult beginnings shaped their personality into someone who is strategic, protective of the people they care about, and cautious around those they don’t yet trust. Despite being rough around the edges, they have a strong moral code: loyalty matters, respect matters, and actions always have consequences.
 Upon arriving in Besties City, my character’s goal is to start fresh and build a legitimate future, even if temptation constantly pulls them toward the criminal world. They’re highly observant, street smart, and capable of handling high-pressure situations, making them useful in legal or illegal work depending on the opportunities around them. However, they genuinely want to avoid falling into the same destructive cycles that shaped their early life. Their future plans include earning stable income through local businesses, making connections in the city, and slowly building a reputation as someone reliable and level-headed.
 Long-term, my character wants to own a business—such as a repair shop, small café, or security company—to create stability and give back to the community that helped them grow. Even though the past may tempt them into gang life or high-risk choices, they aim to stay grounded by focusing on personal growth, loyalty, and building a future that doesn’t rely on fear or violence. In the end, they hope to carve out a life where they are respected not just for what they can do, but for who they’ve become.
 
 RULE-BASED QUESTIONS
+For the following, explain its meaning, why it’s important, and give three examples:
+- POWERGAMING
+- NLR (NEW LIFE RULE)
+- FAIL RP
+- RDM (RANDOM DEATHMATCH)
+- VDM (VEHICLE DEATHMATCH)
+- NVL (NO VALUE OF LIFE)
 POWERGAMING
 Powergaming means forcing actions on others without giving them a fair chance to respond. It’s important because RP requires consent, realism, and equal opportunity for interaction. Powergaming ruins scenes by removing player agency. Examples include: forcing someone into a car with no RP, surviving impossible injuries, or using mechanics in ways that ignore realism.
 NLR — New Life Rule
@@ -172,27 +181,35 @@ VDM means using a vehicle as a weapon without RP justification. It’s important
 NVL — No Value of Life
 NVL means not acting as if your character values their survival. It’s important because RP should reflect realistic fear and consequences. Ignoring danger ruins immersion. Examples: fighting while surrounded by guns, refusing to comply when outnumbered, or charging a vehicle head-on.
 
-Can you kill a Gang B member on sight just because you see them?
+If you’re in Gang A and at war with Gang B, can you kill a Gang B member on sight just because you see them?
 No, you cannot kill on sight. Gang beef still requires valid RP, escalation, and interaction. Simply seeing a rival isn’t enough reason to shoot. Proper initiation and storyline development are required.
-If someone mouths off during a robbery, what should you do?
+
+If you and three gang members stop someone to rob them and they mouth off or refuse to comply, what should you do next?
 You continue RP realistically based on the situation while valuing life. You don’t instantly kill them; you escalate in a believable way. Give warnings, control the scene, and keep RP going. Violence should always follow proper escalation.
-If someone gives you 5 million dollars and walks away, what do you do?
+
+If a stranger gives you 5 million dollars and walks away, what should you do next?
 You must report the situation to staff because random give-aways break economy rules. You should not spend the money or hide it. Staff will remove or investigate it. You continue RP normally while waiting for guidance.
-If a tsunami is happening in 10 minutes, can you rob a house? Why or why not?
+
+If a city-wide tsunami is happening in 10 minutes, can you still rob a house, and why or why not?
 No, you cannot. Tsunami announcements mean wrap up RP and head to safe zones. Starting robberies or crimes is considered rulebreaking. The purpose is to reset the city, not start new scenarios.
 
 SITUATIONAL QUESTIONS
-Getaway driver wants to use a two-seater car for three people
+If you’re planning a bank robbery with two friends and the getaway driver wants to use a two‑seater car, how would your character handle it?
 My character would remind the team that a two-seater makes escape impossible for everyone. They would calmly insist on switching to a proper vehicle rather than risking the entire plan. They would offer solutions, such as stealing a larger car or delaying the robbery. Their goal is to keep things realistic and successful.
-Three armed individuals demand you get in the car
+
+If three armed individuals jump out, point guns at you, and demand you get in the car, what would your character do next?
 My character would comply because their life is in danger. They would avoid escalating and follow commands realistically. Survival comes first in any kidnapping scenario. They would only act once safe or when an opportunity arises.
-Gunfight outside Wildflower Café while working
+
+If a gunfight breaks out outside the Wildflower Cafe while you’re working, how does your character respond?
 My character would prioritize safety by hiding, locking doors, and protecting customers. They would not run outside or get involved. After the situation stabilizes, they would call authorities. Their actions stay grounded and non-heroic.
-Friend messages on Discord saying they were kidnapped
+
+If a friend messages you on a platform like Discord saying they’ve been kidnapped and asking for help, what should you do?
 Out-of-city communication is considered metagaming. I cannot act on Discord messages. My character can only respond to information learned in-city. You tell the friend to use in-city communication.
-RP tension makes you frustrated with another player
+
+If RP causes tension and you get frustrated with another player, how would your character and you handle future interactions?
 My character stays professional and avoids escalating conflict. I would separate OOC feelings from IC actions. If needed, I’d step away to cool down. I’d also report issues to staff rather than reacting emotionally.
-Seeing rule violations like RDM, Fail RP, or Powergaming
+
+If you see a rule violation happening in real time, like RDM, Fail RP, or powergaming, what would you do?
 I would not break rules to retaliate. I would gather information, clip the situation if possible, and report it properly. My character stays in RP where possible, but I follow all reporting procedures. Staff handles enforcement.
 
 PLAYER AGREEMENT
